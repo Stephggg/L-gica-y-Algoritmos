@@ -1,0 +1,52 @@
+Registro 1
+DNI: 7364726
+Nombre: fheouifh
+Apellido: ehgofrehi
+Sexo: g
+Cargo: hgeowghuf
+Salario: 3.74687e+06
+
+Registro 2
+DNI: 38723487
+Nombre: ihfiphj
+Apellido: iehgroih
+Sexo: f
+Cargo: irh
+Salario: 938
+
+Registro 3
+DNI: 7428347
+Nombre: iowfgpi
+Apellido: iuhegoh
+Sexo: r
+Cargo: egg
+Salario: 26000
+
+Registro 4
+DNI: 89372847
+Nombre: ishf
+Apellido: wieuhroh
+Sexo: r
+Cargo: jegirj
+Salario: 100000
+
+Registro 5
+DNI: 938498
+Nombre: irgjoei
+Apellido: ei9gi
+Sexo: r
+Cargo: gujir
+Salario: 760000
+
+
+Clasificacion de empleados por salario:
+Salarios Altos:
+DNI: 7364726, Nombre: fheouifh, Salario: 3.74687e+06
+DNI: 7428347, Nombre: iowfgpi, Salario: 26000
+DNI: 89372847, Nombre: ishf, Salario: 100000
+DNI: 938498, Nombre: irgjoei, Salario: 760000
+
+Salarios Medios:
+
+Salarios Bajos:
+DNI: 38723487, Nombre: ihfiphj, Salario: 938
